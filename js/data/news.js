@@ -18,6 +18,54 @@
 /* global NEWS_DATA */
 const NEWS_DATA = [
   {
+    "id": "madhyamam-dr-abdul-salam-honoured",
+    "title": "ഡോ. അബ്ദുൽ സലാമിനെ പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് ആദരിച്ചു: മാധ്യമം വാർത്ത",
+    "excerpt": "അഭയ കേന്ദ്രം ചാരിറ്റബിൾ സൊസൈറ്റിയുടെ പ്രൊഫ. പി.എ. സഈദ് പുരസ്കാരം നേടിയ ഡോ. അബ്ദുൽ സലാമിനെ പി.ടി.എച്ച് മണ്ണഞ്ചേരി ആദരിച്ചതിനെക്കുറിച്ച് മാധ്യമം പത്രവാർത്ത.",
+    "content": "തിരുവനന്തപുരം അഭയ കേന്ദ്രം ചാരിറ്റബിൾ സൊസൈറ്റിയുടെ പ്രൊഫ. പി.എ. സഈദ് പുരസ്കാരത്തിന് അർഹനായ വണ്ടാനം മെഡിക്കൽ കോളേജ് കാർഡിയോളജി അസോസിയേറ്റ് പ്രൊഫസർ ഡോ. അബ്ദുൽ സലാമിനെ മണ്ണഞ്ചേരി പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് സെന്ററിന്റെ നേതൃത്വത്തിൽ ആദരിച്ചതിനെക്കുറിച്ച് മാധ്യമം ദിനപത്രം (2026 നവംബർ 16, പേജ് 13) റിപ്പോർട്ട് ചെയ്തു.\n\nപി.ടി.എച്ച് മാനേജിങ് ട്രസ്റ്റ് പ്രസിഡന്റ് എസ്. മുഹമ്മദ് ബഷീർ അധ്യക്ഷത വഹിച്ചു. ചടങ്ങിൽ അബ്ദുള്ള വാഴയിൽ, കെ.എ. ഹമീദ് കുഞ്ഞാശാൻ, അഷ്റഫ് പനക്കൽ, നൗഷാദ് കരിമുറ്റം, ടി.എ. അലിക്കുഞ്ഞ് ആശാൻ, നഹാസ് തോപ്പിൽ, ഹംസ ആശാൻ തുടങ്ങിയവർ സംസാരിച്ചു. തുടർന്ന് ഡോ. അബ്ദുൽ സലാമിന്റെ നേതൃത്വത്തിൽ പഞ്ചായത്തിലെ വിവിധ പ്രദേശങ്ങളിലെ കിടപ്പ് രോഗികളെ സന്ദർശിച്ച് പരിചരണം നൽകി.",
+    "date": "2026-11-16",
+    "dateDisplay": "16 November 2026",
+    "category": "News",
+    "image": "assets/images/events/34.jpeg",
+    "featured": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "palliative-care-facilitated-by-dr-abdul-salam",
+    "title": "ഡോ. അബ്ദുൽ സലാമിന്റെ നേതൃത്വത്തിൽ സൗജന്യ പാലിയേറ്റീവ് മെഡിക്കൽ പരിശോധന",
+    "excerpt": "വണ്ടാനം മെഡിക്കൽ കോളേജ് കാർഡിയോളജി അസോസിയേറ്റ് പ്രൊഫസർ ഡോ. അബ്ദുൽ സലാമിന്റെ നേതൃത്വത്തിൽ പി.ടി.എച്ച് സെന്ററിൽ സൗജന്യ പാലിയേറ്റീവ് കെയർ പരിശോധന നടന്നു.",
+    "content": "മണ്ണഞ്ചേരി പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് സെന്ററിൽ പ്രമുഖ കാർഡിയോളജിസ്റ്റ് ഡോ. അബ്ദുൽ സലാമിന്റെ നേതൃത്വത്തിൽ രോഗികൾക്കായി സൗജന്യ പാലിയേറ്റീവ് മെഡിക്കൽ പരിശോധനയും കൺസൾട്ടേഷനും നടന്നു.\n\nകിടപ്പിലായതും ഗുരുതര രോഗങ്ങൾ ബാധിച്ചതുമായ രോഗികൾക്ക് ആവശ്യമായ വേദന നിയന്ത്രണം (Pain Management), ബെഡ്സോർ പരിചരണം, കാത്തറ്ററൈസേഷൻ, മരുന്നുകളുടെ അവലോകനം എന്നിവ ഡോക്ടറുടെ നേതൃത്വത്തിൽ പൂർത്തിയാക്കി. ട്രസ്റ്റ് ഭാരവാഹികളും പരിശീലനം സിദ്ധിച്ച പാലിയേറ്റീവ് നഴ്സുമാരും പങ്കെടുത്തു.",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "News",
+    "image": "assets/images/events/32.jpeg",
+    "featured": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "palliative-home-care-in-operation",
+    "title": "പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് ഹോം കെയർ ഫീൽഡ് പ്രവർത്തനങ്ങൾ സജീവം",
+    "excerpt": "മണ്ണഞ്ചേരിയിലെ കിടപ്പുരോഗികൾക്കായി പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് ഹോം കെയർ ടീമിന്റെ ഭവന സന്ദർശനങ്ങളും പരിചരണ പ്രവർത്തനങ്ങളും ആരംഭിച്ചു.",
+    "content": "പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് ഹോം കെയർ യൂണിറ്റ് മണ്ണഞ്ചേരിയിലെ വീടുകളിലേക്ക് നേരിട്ടെത്തി പരിചരണം നൽകുന്ന ഫീൽഡ് പ്രവർത്തനങ്ങൾ സജീവമാക്കി.\n\nപരിശീലനം ലഭിച്ച നഴ്സിങ് ഓഫീസർമാരും സന്നദ്ധ പ്രവർത്തകരും അടങ്ങുന്ന സംഘം രോഗികളുടെ രക്തസമ്മർദ്ദം, രക്തത്തിലെ പഞ്ചസാരയുടെ അളവ് എന്നിവ പരിശോധിക്കുകയും രോഗികൾക്ക് മാനസിക പിന്തുണയും സാന്ത്വന പരിചരണവും ലഭ്യമാക്കുകയും ചെയ്തു. മണ്ണഞ്ചേരിയിലെ വിവിധ വാർഡുകളിലെ കിടപ്പുരോഗികൾക്ക് ആശ്വാസമായി ഹോം കെയർ സംഘം തുടർ സന്ദർശനങ്ങൾ നടത്തുന്നു.",
+    "date": "2026-10-25",
+    "dateDisplay": "25 October 2026",
+    "category": "Community",
+    "image": "assets/images/events/31.jpeg",
+    "featured": true,
+    "sortOrder": 3
+  },
+  {
+    "id": "palliative-home-care-launch-proclamation",
+    "title": "മണ്ണഞ്ചേരിയിൽ പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് ഹോം കെയർ പ്രവർത്തനങ്ങൾക്ക് തുടക്കം",
+    "excerpt": "അല്ലാഹുവിന്റെ അനുഗ്രഹത്താൽ മണ്ണഞ്ചേരിയിൽ പൂക്കോയ തങ്ങൾ ഹോസ്പിസിന്റെ പാലിയേറ്റീവ് ഹോം കെയർ പ്രവർത്തനങ്ങൾക്ക് തുടക്കം കുറിച്ചു.",
+    "content": "മണ്ണഞ്ചേരിയിൽ പൂക്കോയ തങ്ങൾ ഹോസ്പിസിന്റെ പാലിയേറ്റീവ് ഹോം കെയർ പ്രവർത്തനങ്ങൾക്ക് തുടക്കം കുറിച്ചതിന്റെ ഔദ്യോഗിക അറിയിപ്പ്.\n\nരോഗാവസ്ഥയിൽ കഴിയുന്നവർക്ക് വീടുകളിൽ സാന്ത്വനവും സ്നേഹപരിചരണവും എത്തിക്കാൻ പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് സജ്ജമായി. പരിശീലനം നേടിയ സന്നദ്ധ പ്രവർത്തകരും നഴ്സിങ് ജീവനക്കാരും അടങ്ങുന്ന സംഘം വീടുകൾ സന്ദർശിച്ചു സേവനം നൽകുന്നു.",
+    "date": "2026-10-22",
+    "dateDisplay": "22 October 2026",
+    "category": "Announcement",
+    "image": "assets/images/events/35.jpeg",
+    "featured": false,
+    "sortOrder": 4
+  },
+  {
     "id": "chandrika-pth-centre-54-commences-operations",
     "title": "പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് സെന്റർ പ്രവർത്തനം ആരംഭിച്ചു: ചന്ദ്രിക വാർത്ത",
     "excerpt": "പാണക്കാട് സയ്യിദ് അബ്ബാസലി ശിഹാബ് തങ്ങൾ ഉദ്ഘാടനം നിർവഹിച്ച പി.ടി.എച്ച് മണ്ണഞ്ചേരി പാലിയേറ്റീവ് സെന്റർ പ്രവർത്തനമാരംഭിച്ചതിനെക്കുറിച്ച് ചന്ദ്രിക പത്രവാർത്ത.",
@@ -27,7 +75,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/29.jpg",
     "featured": true,
-    "sortOrder": 1
+    "sortOrder": 5
   },
   {
     "id": "pth-mannancherry-grand-launch-official-poster",
@@ -39,7 +87,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/28.jpeg",
     "featured": true,
-    "sortOrder": 2
+    "sortOrder": 6
   },
   {
     "id": "pth-mannancherry-grand-launch-centre-54",
@@ -51,7 +99,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/23.jpeg",
     "featured": false,
-    "sortOrder": 3
+    "sortOrder": 7
   },
   {
     "id": "womens-mayyith-care-training-class",
@@ -63,7 +111,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/26.png",
     "featured": true,
-    "sortOrder": 4
+    "sortOrder": 8
   },
   {
     "id": "grand-launch-organizing-committee-meeting",
@@ -75,7 +123,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/27.jpeg",
     "featured": false,
-    "sortOrder": 5
+    "sortOrder": 9
   },
   {
     "id": "world-palliative-care-day-seminar-coverage",
@@ -87,7 +135,19 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/25.jpeg",
     "featured": false,
-    "sortOrder": 6
+    "sortOrder": 10
+  },
+  {
+    "id": "world-palliative-care-day-volunteer-meet-dr-sairu-philip",
+    "title": "ലോക പാലിയേറ്റീവ് കെയർ ദിനം: ഡോ. സൈറു ഫിലിപ്പ് വളണ്ടിയർ-ആരോഗ്യ പ്രവർത്തക സംഗമം ഉദ്ഘാടനം ചെയ്തു",
+    "excerpt": "'വേദനാ നിയന്ത്രണം: പാലിയേറ്റീവ് കെയറിന്റെ അനിവാര്യ ഘടകം' — ലോക പാലിയേറ്റീവ് കെയർ ദിന സംഗമം കണ്ണൂർ മെഡിക്കൽ കോളേജ് പ്രിൻസിപ്പൽ ഡോ. സൈറു ഫിലിപ്പ് ഉദ്ഘാടനം ചെയ്തു.",
+    "content": "2026 ഒക്ടോബർ 10 ശനിയാഴ്ച വൈകുന്നേരം 3:00 മണിക്ക് ചിയ്യാംവെളിയിൽ ലോക പാലിയേറ്റീവ് കെയർ ദിനത്തോടനുബന്ധിച്ച് പി.ടി.എച്ച് വളണ്ടിയർ-ആരോഗ്യ പ്രവർത്തക സംഗമം നടന്നു.\n\n'വേദനാ നിയന്ത്രണം: പാലിയേറ്റീവ് കെയറിന്റെ അനിവാര്യ ഘടകം' എന്ന വിഷയത്തിൽ നടന്ന സംഗമം കണ്ണൂർ ഗവ: മെഡിക്കൽ കോളേജ് പ്രിൻസിപ്പൽ ഡോ. സൈറു ഫിലിപ്പ് ഉദ്ഘാടനം ചെയ്തു. രോഗികളുടെ കഠിനമായ വേദന നിയന്ത്രിക്കേണ്ടതിന്റെ പ്രാധാന്യത്തെക്കുറിച്ചും പാലിയേറ്റീവ് വളണ്ടിയർമാരുടെ കരുതലിനെക്കുറിച്ചും ഡോക്ടർ സംസാരിച്ചു. നിർവൃതി ചാരിറ്റബിൾ ട്രസ്റ്റ് നേതാക്കളും വളണ്ടിയർമാരും പങ്കെടുത്തു.",
+    "date": "2026-10-10",
+    "dateDisplay": "10 October 2026",
+    "category": "Awareness",
+    "image": "assets/images/events/33.jpeg",
+    "featured": false,
+    "sortOrder": 11
   },
   {
     "id": "chandrika-coverage-pth-mannancherry-launch",
@@ -99,7 +159,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/24.jpeg",
     "featured": false,
-    "sortOrder": 7
+    "sortOrder": 12
   },
   {
     "id": "grand-launch-brochure-reception",
@@ -111,7 +171,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/22.jpeg",
     "featured": false,
-    "sortOrder": 8
+    "sortOrder": 13
   },
   {
     "id": "grand-launch-programme-invitation",
@@ -123,7 +183,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/21.jpeg",
     "featured": false,
-    "sortOrder": 9
+    "sortOrder": 14
   },
   {
     "id": "world-palliative-care-day-chiyamveli",
@@ -135,7 +195,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/20.jpeg",
     "featured": false,
-    "sortOrder": 10
+    "sortOrder": 15
   },
   {
     "id": "independence-day-flag-hoisting-chiyamveli",
@@ -147,7 +207,7 @@ const NEWS_DATA = [
     "category": "Community",
     "image": "assets/images/events/19.jpeg",
     "featured": false,
-    "sortOrder": 11
+    "sortOrder": 16
   },
   {
     "id": "world-palliative-care-day-campaign-poster",
@@ -159,7 +219,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/18.jpeg",
     "featured": false,
-    "sortOrder": 12
+    "sortOrder": 17
   },
   {
     "id": "lifeliner-training-camp-poster",
@@ -171,7 +231,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/17.jpeg",
     "featured": false,
-    "sortOrder": 13
+    "sortOrder": 18
   },
   {
     "id": "emergency-lifeliner-training-camp-chandrika",
@@ -183,7 +243,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/16.jpeg",
     "featured": false,
-    "sortOrder": 14
+    "sortOrder": 19
   },
   {
     "id": "ramadan-dates-challenge-chandrika-coverage",
@@ -195,7 +255,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/15.jpeg",
     "featured": false,
-    "sortOrder": 15
+    "sortOrder": 20
   },
   {
     "id": "ramadan-dates-challenge-appeal",
@@ -207,7 +267,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/14.png",
     "featured": false,
-    "sortOrder": 16
+    "sortOrder": 21
   },
   {
     "id": "chandrika-training-camp-coverage",
@@ -219,7 +279,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/13.jpeg",
     "featured": false,
-    "sortOrder": 17
+    "sortOrder": 22
   },
   {
     "id": "batch-113-volunteer-graduation",
@@ -231,7 +291,7 @@ const NEWS_DATA = [
     "category": "Community",
     "image": "assets/images/events/12.jpeg",
     "featured": false,
-    "sortOrder": 18
+    "sortOrder": 23
   },
   {
     "id": "palliative-awareness-class-chiyamveli",
@@ -243,7 +303,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/11.jpeg",
     "featured": false,
-    "sortOrder": 19
+    "sortOrder": 24
   },
   {
     "id": "oxygen-concentrator-donation",
@@ -255,7 +315,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/10.jpeg",
     "featured": false,
-    "sortOrder": 20
+    "sortOrder": 25
   },
   {
     "id": "monthly-subscription-scheme",
@@ -267,7 +327,7 @@ const NEWS_DATA = [
     "category": "Community",
     "image": "assets/images/events/9.jpeg",
     "featured": false,
-    "sortOrder": 21
+    "sortOrder": 26
   },
   {
     "id": "dedicated-palliative-care-van",
@@ -279,7 +339,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/8.jpeg",
     "featured": false,
-    "sortOrder": 22
+    "sortOrder": 27
   },
   {
     "id": "vehicle-key-handover-knr-kohinoor",
@@ -291,7 +351,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/7.jpeg",
     "featured": false,
-    "sortOrder": 23
+    "sortOrder": 28
   },
   {
     "id": "chiyamveli-unit-expansion-notice",
@@ -303,7 +363,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/6.jpeg",
     "featured": false,
-    "sortOrder": 24
+    "sortOrder": 29
   },
   {
     "id": "batch-113-training-announcement",
@@ -315,7 +375,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/5.jpeg",
     "featured": false,
-    "sortOrder": 25
+    "sortOrder": 30
   },
   {
     "id": "mannancherry-pth-day-bali-perunnal",
@@ -327,7 +387,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/4.jpeg",
     "featured": false,
-    "sortOrder": 26
+    "sortOrder": 31
   },
   {
     "id": "independence-day-flag-2026",
@@ -339,7 +399,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/3.jpeg",
     "featured": false,
-    "sortOrder": 27
+    "sortOrder": 32
   },
   {
     "id": "vehicle-donation-chandrika-2026",
@@ -351,7 +411,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/2.jpeg",
     "featured": false,
-    "sortOrder": 28
+    "sortOrder": 33
   },
   {
     "id": "equipment-handover-august-2026",
@@ -363,7 +423,19 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/1.jpeg",
     "featured": false,
-    "sortOrder": 29
+    "sortOrder": 34
+  },
+  {
+    "id": "launch-of-nirvrithi-trust-pth-unit",
+    "title": "നിർവൃതി ചാരിറ്റബിൾ ട്രസ്റ്റ് & പി.ടി.എച്ച് മണ്ണഞ്ചേരി യൂണിറ്റ് ഉദ്ഘാടനം",
+    "excerpt": "നിർവൃതി ചാരിറ്റബിൾ ട്രസ്റ്റിൻ്റെ നേതൃത്വത്തിൽ പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് ഹോംകെയർ യൂണിറ്റ് ചിയാംവെളിയിൽ പ്രവർത്തനമാരംഭിച്ചു.",
+    "content": "മണ്ണഞ്ചേരി ചിയാംവെളി കേന്ദ്രീകരിച്ച് പ്രവർത്തിക്കുന്ന നിർവൃതി ചാരിറ്റബിൾ ട്രസ്റ്റിന്റെ (Reg. No: ALP-58/2026) നേതൃത്വത്തിൽ പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് ഹോംകെയർ യൂണിറ്റിന്റെ പ്രാരംഭ പ്രവർത്തനങ്ങൾ ആരംഭിച്ചു. ട്രസ്റ്റ് ചെയർമാൻ എസ്. മുഹമ്മദ് ബഷീർ, സെക്രട്ടറി നഹാസ് തോപ്പിൽ, ട്രഷറർ ഹംസ ആശാൻ തുടങ്ങിയ ട്രസ്റ്റ് ഭാരവാഹികൾ യോഗത്തിൽ സംബന്ധിച്ചു.",
+    "date": "2026-08-15",
+    "dateDisplay": "15 August 2026",
+    "category": "Event",
+    "image": "assets/images/events/30.jpeg",
+    "featured": false,
+    "sortOrder": 35
   }
 ];
 

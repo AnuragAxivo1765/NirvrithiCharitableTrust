@@ -3,7 +3,7 @@
  * Real photographs from Pookoya Thangal Hospice (ALP-58/2026), Mannancherry.
  *
  * SCHEMA:
- *   id          - unique identifier (e.g. "gallery-30")
+ *   id          - unique identifier (e.g. "gallery-44")
  *   src         - relative path to image file
  *   alt         - accessible image description
  *   caption     - display caption in lightbox
@@ -16,6 +16,94 @@
 
 /* global GALLERY_DATA */
 const GALLERY_DATA = [
+  {
+    "id": "gallery-44",
+    "src": "assets/images/gallery/44.jpeg",
+    "alt": "Community leaders and volunteers honouring Dr. Abdul Salam outside the Pookoya Thangal Hospice office in Chiyamveli",
+    "caption": "Felicitation Ceremony Honouring Dr. Abdul Salam at PTH Chiyamveli",
+    "event": "Dr. Abdul Salam Felicitation",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "Community",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-43",
+    "src": "assets/images/gallery/43.jpeg",
+    "alt": "Dr. Abdul Salam reviewing case notes and consulting with palliative patient and nursing team at PTH center",
+    "caption": "Palliative Patient Diagnostic & Clinical Consultation with Dr. Abdul Salam",
+    "event": "Palliative Clinical Consultation",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "Awareness",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-42",
+    "src": "assets/images/gallery/42.jpeg",
+    "alt": "Dr. Abdul Salam and palliative home care nursing team assessing an elderly patient at home in Mannancherry",
+    "caption": "Home Visit & Palliative Care Assessment by Dr. Abdul Salam & Nurses",
+    "event": "PTH Home Care Visits",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "Community",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-41",
+    "src": "assets/images/gallery/41.jpeg",
+    "alt": "Dr. Abdul Salam, nursing officers, and student volunteers assembled before the dedicated palliative mobile care van",
+    "caption": "PTH Mobile Care Vehicle & Dedicated Field Healthcare Team",
+    "event": "Mobile Palliative Care",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "Equipment",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-40",
+    "src": "assets/images/gallery/40.jpeg",
+    "alt": "Dr. Abdul Salam and nursing staff conducting clinical discussion inside Pookoya Thangal Hospice office with patient families",
+    "caption": "Clinical Orientation & Volunteer Briefing Inside Hospice Office",
+    "event": "PTH Center Operations",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "Community",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-39",
+    "src": "assets/images/gallery/39.jpeg",
+    "alt": "Volunteer cohort and community members gathered outside the hospice storefront in Chiyamveli",
+    "caption": "Community Gathering & Volunteer Welcome Outside PTH Center",
+    "event": "Community Healthcare Camp",
+    "date": "2026-11-15",
+    "dateDisplay": "15 November 2026",
+    "category": "Community",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-38",
+    "src": "assets/images/gallery/38.jpeg",
+    "alt": "Commemorative photographic highlights of PTH Centre 54 Grand Launch and office ribbon cutting at Chiyamveli",
+    "caption": "Grand Launch Highlights & Office Ribbon Cutting Ceremony",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "portrait"
+  },
+  {
+    "id": "gallery-37",
+    "src": "assets/images/gallery/37.jpeg",
+    "alt": "Panakkad Sayed Abbasali Shihab Thangal presenting the framed Centre 54 affiliation certificate to Nirvrithi Trust leaders",
+    "caption": "PTH Centre 54 Affiliation Certificate Presentation by Sayed Abbasali Shihab Thangal",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "portrait"
+  },
   {
     "id": "gallery-35",
     "src": "assets/images/gallery/35.jpeg",

@@ -18,16 +18,40 @@
 /* global NEWS_DATA */
 const NEWS_DATA = [
   {
-    "id": "grand-launch-organizing-committee-meeting",
-    "title": "#PTH Mannancherry — #Grand Launch",
-    "excerpt": "സംഘാടക സമിതി രൂപീകരണം — മണ്ണഞ്ചേരി ഗ്രാമ പഞ്ചായത്ത് മെമ്പർ ബി നിസാർ ഉത്ഘാടനം നിർവഹിക്കുന്നു.",
-    "content": "#PTH Mannancherry\n#Grand Launch\n\nസംഘാടക സമിതി രൂപീകരണം \n\nമണ്ണഞ്ചേരി ഗ്രാമ പഞ്ചായത്ത് മെമ്പർ ബി നിസാർ ഉത്ഘാടനം നിർവഹിക്കുന്നു.",
-    "date": "2026-09-15",
-    "dateDisplay": "September 2026",
-    "category": "Event",
-    "image": "assets/images/events/27.jpeg",
+    "id": "chandrika-pth-centre-54-commences-operations",
+    "title": "പൂക്കോയ തങ്ങൾ ഹോസ്പിസ് പാലിയേറ്റീവ് സെന്റർ പ്രവർത്തനം ആരംഭിച്ചു: ചന്ദ്രിക വാർത്ത",
+    "excerpt": "പാണക്കാട് സയ്യിദ് അബ്ബാസലി ശിഹാബ് തങ്ങൾ ഉദ്ഘാടനം നിർവഹിച്ച പി.ടി.എച്ച് മണ്ണഞ്ചേരി പാലിയേറ്റീവ് സെന്റർ പ്രവർത്തനമാരംഭിച്ചതിനെക്കുറിച്ച് ചന്ദ്രിക പത്രവാർത്ത.",
+    "content": "കാരുണ്യത്തിന്റെയും മാനവിക സേവനത്തിന്റെയും പുതിയ അധ്യായം കുറിച്ചുകൊണ്ട് മുസ്ലിം ലീഗ് സംസ്ഥാന കമ്മിറ്റിയുടെ പൂക്കോയ തങ്ങൾ ഹോസ്പിസിന്റെ കേരളത്തിലെ 54-ാമത് സെന്റർ മണ്ണഞ്ചേരി ചിയാംവെളിയിൽ പ്രവർത്തനം ആരംഭിച്ചതിനെക്കുറിച്ച് ചന്ദ്രിക ദിനപത്രം (2026 ഒക്ടോബർ 20, പേജ് 10) റിപ്പോർട്ട് ചെയ്തു.\n\nപി.ടി.എച്ച് സംസ്ഥാന ചെയർമാൻ പാണക്കാട് സയ്യിദ് അബ്ബാസലി ശിഹാബ് തങ്ങൾ സെന്ററിന്റെ ഔദ്യോഗിക ഉദ്ഘാടനം നിർവഹിച്ചു. നിർവൃതി ചാരിറ്റബിൾ ട്രസ്റ്റ് ചെയർമാൻ എസ്. മുഹമ്മദ് ബഷീർ അധ്യക്ഷത വഹിച്ചു. എം.എൽ.എ പി.പി. ചിത്തരഞ്ജൻ പാലിയേറ്റീവ് കെട്ടിടം ഉദ്ഘാടനം ചെയ്തു. അഡ്വ. ഹാരിസ് ബീരാൻ എം.പി, എ.ഡി. തോമസ് എം.എൽ.എ, ഡോ. സൈറു ഫിലിപ്പ്, ഗ്രാമപഞ്ചായത്ത് പ്രസിഡന്റ് ദീപ്തി അജയകുമാർ, ബി. നിസാർ തുടങ്ങിയ പ്രമുഖർ സംബന്ധിച്ചു.",
+    "date": "2026-10-20",
+    "dateDisplay": "20 October 2026",
+    "category": "News",
+    "image": "assets/images/events/29.jpg",
     "featured": true,
     "sortOrder": 1
+  },
+  {
+    "id": "pth-mannancherry-grand-launch-official-poster",
+    "title": "PTH Mannancherry Grand Launch Centre 54 — Official Proclamation",
+    "excerpt": "Official announcement and proclamation poster for the historic Grand Launch of Pookoya Thangal Hospice Centre 54 at Spring Auditorium, Chiyamveli.",
+    "content": "Official proclamation poster for the Grand Launch of Pookoya Thangal Hospice Palliative Home Care Unit (Centre 54)—the first PTH centre in Alappuzha District—managed by Nirvrithi Charitable Trust (Reg. No: ALP-58/2026).\n\nGrand Launch Date: Sunday, 18 October 2026 at 6:30 PM\nVenue: Spring Auditorium, Chiyamveli Junction (Panakkad Sayed Hyderali Shihab Thangal Nagar)\n\nInaugurated by Panakkad Sayed Abbasali Shihab Thangal, with distinguished guests including Adv. Haris Beeran M.P., A.D. Thomas MLA, Blathur Abubacker Haji, T.P. Abdullakkutty Haji, Dr. M.A. Ameerali, M.K. Naushad, and Naushad Baqavi Chirayinkeezhu.",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Announcement",
+    "image": "assets/images/events/28.jpeg",
+    "featured": true,
+    "sortOrder": 2
+  },
+  {
+    "id": "pth-mannancherry-grand-launch-centre-54",
+    "title": "PTH Mannancherry Grand Launch: 1st Palliative Centre in Alappuzha (Centre 54)",
+    "excerpt": "Panakkad Sayed Abbasali Shihab Thangal inaugurates PTH Mannancherry Centre 54 at Spring Auditorium, Chiyamveli.",
+    "content": "The historic grand launch of Pookoya Thangal Hospice (PTH) Mannancherry—the 54th PTH Centre in Kerala and the very first in Alappuzha District—was held on Sunday, 18 October 2026 at 6:30 PM at Spring Auditorium, Panakkad Sayed Hyderali Shihab Thangal Nagar, Chiyamveli.\n\nThe home care unit was formally dedicated by Panakkad Sayed Abbasali Shihab Thangal (Chairman, PTH Kerala). The hospice office was inaugurated by Adv. Haris Beeran M.P., and the website was inaugurated by Hon. MLA A.D. Thomas. Dignitaries including Grama Panchayat President Deepti Ajaykumar, Dr. Sairu Philip, and community leaders joined in honoring this compassionate milestone.",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "image": "assets/images/events/23.jpeg",
+    "featured": false,
+    "sortOrder": 3
   },
   {
     "id": "womens-mayyith-care-training-class",
@@ -39,7 +63,19 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/26.png",
     "featured": true,
-    "sortOrder": 2
+    "sortOrder": 4
+  },
+  {
+    "id": "grand-launch-organizing-committee-meeting",
+    "title": "#PTH Mannancherry — #Grand Launch",
+    "excerpt": "സംഘാടക സമിതി രൂപീകരണം — മണ്ണഞ്ചേരി ഗ്രാമ പഞ്ചായത്ത് മെമ്പർ ബി നിസാർ ഉത്ഘാടനം നിർവഹിക്കുന്നു.",
+    "content": "#PTH Mannancherry\n#Grand Launch\n\nസംഘാടക സമിതി രൂപീകരണം \n\nമണ്ണഞ്ചേരി ഗ്രാമ പഞ്ചായത്ത് മെമ്പർ ബി നിസാർ ഉത്ഘാടനം നിർവഹിക്കുന്നു.",
+    "date": "2026-09-15",
+    "dateDisplay": "September 2026",
+    "category": "Event",
+    "image": "assets/images/events/27.jpeg",
+    "featured": false,
+    "sortOrder": 5
   },
   {
     "id": "world-palliative-care-day-seminar-coverage",
@@ -51,7 +87,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/25.jpeg",
     "featured": false,
-    "sortOrder": 3
+    "sortOrder": 6
   },
   {
     "id": "chandrika-coverage-pth-mannancherry-launch",
@@ -63,19 +99,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/24.jpeg",
     "featured": false,
-    "sortOrder": 4
-  },
-  {
-    "id": "pth-mannancherry-grand-launch-centre-54",
-    "title": "PTH Mannancherry Grand Launch: 1st Palliative Centre in Alappuzha (Centre 54)",
-    "excerpt": "Panakkad Sayed Abbasali Shihab Thangal inaugurates PTH Mannancherry Centre 54 at Spring Auditorium, Chiyamveli.",
-    "content": "The historic grand launch of Pookoya Thangal Hospice (PTH) Mannancherry—the 54th PTH Centre in Kerala and the very first in Alappuzha District—was held on Sunday, 18 October 2026 at 6:30 PM at Spring Auditorium, Panakkad Sayed Hyderali Shihab Thangal Nagar, Chiyamveli.\n\nThe home care unit was formally dedicated by Panakkad Sayed Abbasali Shihab Thangal (Chairman, PTH Kerala). The hospice office was inaugurated by Adv. Haris Beeran M.P., and the website was inaugurated by Hon. MLA A.D. Thomas. Dignitaries including Grama Panchayat President Deepti Ajaykumar, Dr. Sairu Philip, and community leaders joined in honoring this compassionate milestone.",
-    "date": "2026-10-18",
-    "dateDisplay": "18 October 2026",
-    "category": "Event",
-    "image": "assets/images/events/23.jpeg",
-    "featured": true,
-    "sortOrder": 5
+    "sortOrder": 7
   },
   {
     "id": "grand-launch-brochure-reception",
@@ -87,7 +111,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/22.jpeg",
     "featured": false,
-    "sortOrder": 6
+    "sortOrder": 8
   },
   {
     "id": "grand-launch-programme-invitation",
@@ -99,7 +123,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/21.jpeg",
     "featured": false,
-    "sortOrder": 7
+    "sortOrder": 9
   },
   {
     "id": "world-palliative-care-day-chiyamveli",
@@ -111,7 +135,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/20.jpeg",
     "featured": false,
-    "sortOrder": 8
+    "sortOrder": 10
   },
   {
     "id": "independence-day-flag-hoisting-chiyamveli",
@@ -123,7 +147,7 @@ const NEWS_DATA = [
     "category": "Community",
     "image": "assets/images/events/19.jpeg",
     "featured": false,
-    "sortOrder": 9
+    "sortOrder": 11
   },
   {
     "id": "world-palliative-care-day-campaign-poster",
@@ -135,7 +159,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/18.jpeg",
     "featured": false,
-    "sortOrder": 10
+    "sortOrder": 12
   },
   {
     "id": "lifeliner-training-camp-poster",
@@ -147,7 +171,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/17.jpeg",
     "featured": false,
-    "sortOrder": 11
+    "sortOrder": 13
   },
   {
     "id": "emergency-lifeliner-training-camp-chandrika",
@@ -159,7 +183,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/16.jpeg",
     "featured": false,
-    "sortOrder": 12
+    "sortOrder": 14
   },
   {
     "id": "ramadan-dates-challenge-chandrika-coverage",
@@ -171,7 +195,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/15.jpeg",
     "featured": false,
-    "sortOrder": 13
+    "sortOrder": 15
   },
   {
     "id": "ramadan-dates-challenge-appeal",
@@ -183,7 +207,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/14.png",
     "featured": false,
-    "sortOrder": 14
+    "sortOrder": 16
   },
   {
     "id": "chandrika-training-camp-coverage",
@@ -195,7 +219,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/13.jpeg",
     "featured": false,
-    "sortOrder": 15
+    "sortOrder": 17
   },
   {
     "id": "batch-113-volunteer-graduation",
@@ -207,7 +231,7 @@ const NEWS_DATA = [
     "category": "Community",
     "image": "assets/images/events/12.jpeg",
     "featured": false,
-    "sortOrder": 16
+    "sortOrder": 18
   },
   {
     "id": "palliative-awareness-class-chiyamveli",
@@ -219,7 +243,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/11.jpeg",
     "featured": false,
-    "sortOrder": 17
+    "sortOrder": 19
   },
   {
     "id": "oxygen-concentrator-donation",
@@ -231,7 +255,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/10.jpeg",
     "featured": false,
-    "sortOrder": 18
+    "sortOrder": 20
   },
   {
     "id": "monthly-subscription-scheme",
@@ -243,7 +267,7 @@ const NEWS_DATA = [
     "category": "Community",
     "image": "assets/images/events/9.jpeg",
     "featured": false,
-    "sortOrder": 19
+    "sortOrder": 21
   },
   {
     "id": "dedicated-palliative-care-van",
@@ -255,7 +279,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/8.jpeg",
     "featured": false,
-    "sortOrder": 20
+    "sortOrder": 22
   },
   {
     "id": "vehicle-key-handover-knr-kohinoor",
@@ -267,7 +291,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/7.jpeg",
     "featured": false,
-    "sortOrder": 21
+    "sortOrder": 23
   },
   {
     "id": "chiyamveli-unit-expansion-notice",
@@ -279,7 +303,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/6.jpeg",
     "featured": false,
-    "sortOrder": 22
+    "sortOrder": 24
   },
   {
     "id": "batch-113-training-announcement",
@@ -291,7 +315,7 @@ const NEWS_DATA = [
     "category": "Awareness",
     "image": "assets/images/events/5.jpeg",
     "featured": false,
-    "sortOrder": 23
+    "sortOrder": 25
   },
   {
     "id": "mannancherry-pth-day-bali-perunnal",
@@ -303,7 +327,7 @@ const NEWS_DATA = [
     "category": "Announcement",
     "image": "assets/images/events/4.jpeg",
     "featured": false,
-    "sortOrder": 24
+    "sortOrder": 26
   },
   {
     "id": "independence-day-flag-2026",
@@ -315,7 +339,7 @@ const NEWS_DATA = [
     "category": "Event",
     "image": "assets/images/events/3.jpeg",
     "featured": false,
-    "sortOrder": 25
+    "sortOrder": 27
   },
   {
     "id": "vehicle-donation-chandrika-2026",
@@ -327,7 +351,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/2.jpeg",
     "featured": false,
-    "sortOrder": 26
+    "sortOrder": 28
   },
   {
     "id": "equipment-handover-august-2026",
@@ -339,7 +363,7 @@ const NEWS_DATA = [
     "category": "News",
     "image": "assets/images/events/1.jpeg",
     "featured": false,
-    "sortOrder": 27
+    "sortOrder": 29
   }
 ];
 

@@ -17,6 +17,72 @@
 /* global GALLERY_DATA */
 const GALLERY_DATA = [
   {
+    "id": "gallery-35",
+    "src": "assets/images/gallery/35.jpeg",
+    "alt": "Panakkad Sayed Abbasali Shihab Thangal delivering the inaugural address at the Grand Launch of PTH Mannancherry Centre 54",
+    "caption": "Panakkad Sayed Abbasali Shihab Thangal Delivering Inaugural Address",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-36",
+    "src": "assets/images/gallery/36.jpg",
+    "alt": "Chandrika newspaper report on the grand inauguration and commencement of PTH Centre 54 in Mannancherry",
+    "caption": "Chandrika Media Coverage: Palliative Centre Commences Operations",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-20",
+    "dateDisplay": "20 October 2026",
+    "category": "Event",
+    "aspect": "portrait"
+  },
+  {
+    "id": "gallery-34",
+    "src": "assets/images/gallery/34.jpeg",
+    "alt": "Dignitaries and trust office bearers holding the official Pookoya Thangal Hospice flag during the Centre 54 dedication ceremony",
+    "caption": "Official PTH Flag Handover & Unit Dedication Ceremony",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-32",
+    "src": "assets/images/gallery/32.jpeg",
+    "alt": "Hon. MLA A.D. Thomas officially launching the Nirvrithi Charitable Trust & PTH website on stage at Spring Auditorium",
+    "caption": "Official Website Launch by Hon. MLA A.D. Thomas",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-33",
+    "src": "assets/images/gallery/33.jpeg",
+    "alt": "Mannancherry Grama Panchayat President Deepti Ajaykumar addressing the gathering at the Grand Launch assembly",
+    "caption": "Grama Panchayat President Deepti Ajaykumar Addressing the Assembly",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "landscape"
+  },
+  {
+    "id": "gallery-31",
+    "src": "assets/images/gallery/31.jpeg",
+    "alt": "Islamic scholar Naushad Baqavi Chirayinkeezhu delivering the keynote address at the Grand Launch of Centre 54",
+    "caption": "Keynote Address by Naushad Baqavi Chirayinkeezhu",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "landscape"
+  },
+  {
     "id": "gallery-30",
     "src": "assets/images/gallery/30.jpeg",
     "alt": "Large evening gathering of committee members and volunteers for PTH Mannancherry Grand Launch preparations",

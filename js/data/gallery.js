@@ -105,17 +105,6 @@ const GALLERY_DATA = [
     "aspect": "portrait"
   },
   {
-    "id": "gallery-35",
-    "src": "assets/images/gallery/35.jpeg",
-    "alt": "Panakkad Sayed Abbasali Shihab Thangal delivering the inaugural address at the Grand Launch of PTH Mannancherry Centre 54",
-    "caption": "Panakkad Sayed Abbasali Shihab Thangal Delivering Inaugural Address",
-    "event": "PTH Centre 54 Grand Launch",
-    "date": "2026-10-18",
-    "dateDisplay": "18 October 2026",
-    "category": "Event",
-    "aspect": "landscape"
-  },
-  {
     "id": "gallery-36",
     "src": "assets/images/gallery/36.jpg",
     "alt": "Chandrika newspaper report on the grand inauguration and commencement of PTH Centre 54 in Mannancherry",
@@ -125,6 +114,17 @@ const GALLERY_DATA = [
     "dateDisplay": "20 October 2026",
     "category": "Event",
     "aspect": "portrait"
+  },
+  {
+    "id": "gallery-35",
+    "src": "assets/images/gallery/35.jpeg",
+    "alt": "Panakkad Sayed Abbasali Shihab Thangal delivering the inaugural address at the Grand Launch of PTH Mannancherry Centre 54",
+    "caption": "Panakkad Sayed Abbasali Shihab Thangal Delivering Inaugural Address",
+    "event": "PTH Centre 54 Grand Launch",
+    "date": "2026-10-18",
+    "dateDisplay": "18 October 2026",
+    "category": "Event",
+    "aspect": "landscape"
   },
   {
     "id": "gallery-34",
@@ -138,10 +138,10 @@ const GALLERY_DATA = [
     "aspect": "landscape"
   },
   {
-    "id": "gallery-32",
-    "src": "assets/images/gallery/32.jpeg",
-    "alt": "Hon. MLA A.D. Thomas officially launching the Nirvrithi Charitable Trust & PTH website on stage at Spring Auditorium",
-    "caption": "Official Website Launch by Hon. MLA A.D. Thomas",
+    "id": "gallery-33",
+    "src": "assets/images/gallery/33.jpeg",
+    "alt": "Mannancherry Grama Panchayat President Deepti Ajaykumar addressing the gathering at the Grand Launch assembly",
+    "caption": "Grama Panchayat President Deepti Ajaykumar Addressing the Assembly",
     "event": "PTH Centre 54 Grand Launch",
     "date": "2026-10-18",
     "dateDisplay": "18 October 2026",
@@ -149,10 +149,10 @@ const GALLERY_DATA = [
     "aspect": "landscape"
   },
   {
-    "id": "gallery-33",
-    "src": "assets/images/gallery/33.jpeg",
-    "alt": "Mannancherry Grama Panchayat President Deepti Ajaykumar addressing the gathering at the Grand Launch assembly",
-    "caption": "Grama Panchayat President Deepti Ajaykumar Addressing the Assembly",
+    "id": "gallery-32",
+    "src": "assets/images/gallery/32.jpeg",
+    "alt": "Hon. MLA A.D. Thomas officially launching the Nirvrithi Charitable Trust & PTH website on stage at Spring Auditorium",
+    "caption": "Official Website Launch by Hon. MLA A.D. Thomas",
     "event": "PTH Centre 54 Grand Launch",
     "date": "2026-10-18",
     "dateDisplay": "18 October 2026",

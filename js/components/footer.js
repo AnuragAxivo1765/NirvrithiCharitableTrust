@@ -46,12 +46,12 @@
         <li><a href="equipment.html" class="footer__link">Equipment</a></li>
         <li><a href="news.html" class="footer__link">News &amp; Events</a></li>
         <li><a href="gallery.html" class="footer__link">Gallery</a></li>
-        <li>
+        <!-- <li>
           <a href="assets/Docs/NirvrithiCharitableTrust.pdf" target="_blank" rel="noopener noreferrer" class="footer__link" style="display:inline-flex;align-items:center;gap:6px;">
             Trust Deed (PDF)
             <span style="font-size:9px;font-weight:700;padding:1px 5px;background:rgba(30,86,60,0.12);color:var(--clr-primary-dark);border-radius:3px;">16P ↗</span>
           </a>
-        </li>
+        </li> -->
         <li><a href="index.html#donate" class="footer__link">Donate</a></li>
         <li><a href="index.html#contact" class="footer__link">Contact</a></li>
         <li><a href="privacy.html" class="footer__link">Privacy Policy</a></li>

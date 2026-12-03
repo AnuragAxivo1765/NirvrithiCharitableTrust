@@ -34,6 +34,18 @@
           <strong>Pookoya Thangal Hospice (PTH)</strong><br>
           <em>An initiative of IUML Kerala State Committee · Est. 15 August 2020</em>
         </p>
+        <div class="footer__developer">
+          <a href="https://axivo.in" target="_blank" rel="noopener noreferrer" class="footer__axivo-link" aria-label="Developed by AXIVO">
+            <img
+              src="assets/logo/AxivoLogoBlack.png"
+              alt="AXIVO"
+              class="footer__axivo-logo"
+              width="130"
+              height="36"
+              loading="lazy"
+            />
+          </a>
+        </div>
       </div>
     </div>
 

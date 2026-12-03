@@ -1595,6 +1595,11 @@
   align-items: flex-start;
 }
 
+.footer__brand {
+  flex-shrink: 0;
+  display: block;
+}
+
 .footer__logo {
   width: 56px;
   height: 56px;
@@ -1640,6 +1645,30 @@
 
 .footer__affiliation strong {
   color: rgba(255,255,255,0.60);
+}
+
+.footer__developer {
+  padding-top: var(--sp-3);
+  margin-top: var(--sp-1);
+}
+
+.footer__axivo-link {
+  display: inline-flex;
+  align-items: center;
+  opacity: 0.85;
+  transition: opacity var(--transition-fast);
+}
+
+.footer__axivo-link:hover {
+  opacity: 1;
+}
+
+.footer__axivo-logo {
+  width: 130px;
+  height: 36px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .footer__heading {
